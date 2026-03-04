@@ -1,2 +1,2 @@
 ---
-**[Home](Home)** | [[Page 1 Title]] | [[Page 2 Title]] | [[Page 3 Title]] | [[Page 4 Title]] | [[Page 5 Title]]
+**[Home](Home)** | [[What is Windows Efficiency Mode?]] | [[Why Efficiency Mode Causes Lag]] | [[Why It Cannot Be Permanently Disabled Manually]] | [[ow EffOff Solves This]] | [[Frequently Asked Questions (FAQ)]]
